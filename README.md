@@ -12,6 +12,20 @@ I build production systems end to end: **LLM pipelines, AI agents, browser autom
 | [**nhatrang-alert-worker**](https://github.com/admin11111111113/nhatrang-alert-worker) | A serverless monitoring bot: RSS and the Open-Meteo forecast go through regex filters, then Workers AI translates and summarizes. Results are de-duplicated in KV and delivered to Telegram. |
 | [**VideoRils**](https://videorils.com) · [site repo](https://github.com/admin11111111113/videorils-site) | My SaaS product, an AI short-video generator. It writes scripts with an LLM, voices them with TTS, picks stock media, adds word-level subtitles from Whisper and renders with ffmpeg. There is a desktop app and a browser version (WebCodecs, WASM Whisper). The product has crypto payments and licensing. |
 
+| [**android-fleet-control**](https://github.com/admin11111111113/android-fleet-control) | A desktop app plus a cloud backend for fleets of Android phones over ADB: a health monitor, bulk actions and remote commands through a Cloudflare Durable Object. It is based on a system I ran on 2 PCs with phone racks. |
+
+#### Websites I built (live, source on GitHub)
+| Site | About |
+|---|---|
+| [videorils.com](https://videorils.com/) · [repo](https://github.com/admin11111111113/videorils-site) | The SaaS product site: 600+ bilingual pages, programmatic SEO, a web app with in-browser rendering |
+| [vietavto.pro](http://vietavto.pro/) · [repo](https://github.com/admin11111111113/vietavto) | A car rental site in Nha Trang (RU/EN), with leads sent to a Telegram bot through a relay server |
+| [putevkavray.pro](https://putevkavray.pro/) · [repo](https://github.com/admin11111111113/putevkavray) | A tours and travel affiliate site (Travelpayouts) |
+| [helphelper.pro](https://helphelper.pro/) · [repo](https://github.com/admin11111111113/helphelper) | A psychological support site with an AI chat assistant |
+| [VietFlowers](https://admin11111111113.github.io/vietflowers/) · [repo](https://github.com/admin11111111113/vietflowers) | A flower delivery site for Nha Trang, built by a static generator |
+| [RepairBoard](https://admin11111111113.github.io/repairboard-site/) · [repo](https://github.com/admin11111111113/repairboard-site) | A repair-services board |
+| [CoreAI Pool](https://admin11111111113.github.io/coreai-pool/) · [repo](https://github.com/admin11111111113/coreai-pool) | The frontend for an AI chat subscription service |
+| [tut-more.ru](http://tut-more.ru/) · [repo](https://github.com/admin11111111113/-gotur) | A travel site |
+
 #### Also built (code private: client work under NDA or commercial)
 - A multi-marketplace operations console: browser automation over CDP for platforms with no public API, LLM reply drafting with human-in-the-loop, and scheduled AI agents for incident fixing and KPI reports.
 - An RTMP restream server on a VPS: one OBS stream goes to 5 platforms through nginx-rtmp, stunnel and ffmpeg.
