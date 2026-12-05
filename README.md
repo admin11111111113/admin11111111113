@@ -12,9 +12,9 @@ We build production systems end to end: **LLM pipelines, AI agents, browser auto
 | [**nhatrang-alert-worker**](https://github.com/admin11111111113/nhatrang-alert-worker) | A serverless monitoring bot: RSS and the Open-Meteo forecast go through regex filters, then Workers AI translates and summarizes. Results are de-duplicated in KV and delivered to Telegram. |
 | [**VideoRils**](https://videorils.com) · [site repo](https://github.com/admin11111111113/videorils-site) | Our SaaS product, an AI short-video generator. Windows desktop apps (installer, auto-updater, licensing) were also published in the **Microsoft Store** (MSIX, publisher Deidei Corp). It writes scripts with an LLM, voices them with TTS, picks stock media, adds word-level subtitles from Whisper and renders with ffmpeg. There is a desktop app and a browser version (WebCodecs, WASM Whisper). The product has crypto payments and licensing. |
 
-| [**android-fleet-control**](https://github.com/admin11111111113/android-fleet-control) | A desktop app plus a cloud backend for fleets of Android phones over ADB: a health monitor, bulk actions and remote commands through a Cloudflare Durable Object. It is based on a system I ran on 2 PCs with phone racks. |
+| [**android-fleet-control**](https://github.com/admin11111111113/android-fleet-control) | A desktop app plus a cloud backend for fleets of Android phones over ADB: a health monitor, bulk actions and remote commands through a Cloudflare Durable Object. It is based on a system we ran on 2 PCs with phone racks. |
 
-#### Websites I built (live, source on GitHub)
+#### Websites we built (live, source on GitHub)
 | Site | About |
 |---|---|
 | [videorils.com](https://videorils.com/) · [repo](https://github.com/admin11111111113/videorils-site) | The SaaS product site: 600+ bilingual pages, programmatic SEO, a web app with in-browser rendering |
