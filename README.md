@@ -2,6 +2,8 @@
 
 We build production systems end to end: **LLM pipelines, AI agents, browser automation, Telegram bots and serverless back-ends.** We take a task from zero to something that runs unattended in production. Based in Nha Trang, Vietnam (UTC+7). Open to remote work.
 
+📄 **[Download CV (PDF)](Roman_Deidei_AI_Automation_Engineer_CV.pdf)**
+
 **Stack:** Python · JavaScript/Node.js · Cloudflare Workers/KV/Workers AI · Playwright / Chrome DevTools Protocol · Groq / Gemini / Claude APIs · Whisper · Edge TTS · ffmpeg · Linux VPS (nginx, systemd) · Flask · Firebase · Git
 
 #### Featured projects
