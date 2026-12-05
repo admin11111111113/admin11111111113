@@ -16,6 +16,8 @@ We build production systems end to end: **LLM pipelines, AI agents, browser auto
 | [**android-fleet-control**](https://github.com/admin11111111113/android-fleet-control) | Production-derived system for fleets of Android phones on 2 PCs: a tkinter ADB panel (uiautomator tab control, a per-device thread pool, a time-window scheduler, real health monitoring), a PC agent, a Cloudflare Durable Object backend and a React Native remote app. |
 | [**shortvideo-autopilot**](https://github.com/admin11111111113/shortvideo-autopilot) | Daily autopilot for a short-video channel. An LLM writes the script, the video is built and passes a Whisper quality gate, then publishing is scheduled to YouTube Shorts, TikTok, VK and Facebook over the Chrome DevTools Protocol. |
 | [**ai-avatar-content-pipeline**](https://github.com/admin11111111113/ai-avatar-content-pipeline) | AI-avatar channel automation: trend research, LLM scripts with retention-based hooks, HeyGen avatar video, ffmpeg editing and subtitles, publishing to 6 platforms, and analytics fed back into the prompts. |
+| [**telegram-lead-catcher**](https://github.com/admin11111111113/telegram-lead-catcher) | A Telethon userbot that watches 90+ city Telegram groups. It classifies requests into 18 categories with keyword rules plus Gemini and filters out sellers, spam and scams. The filters were tuned on a labeled message history. Leads go to forum topics. |
+| [**classifieds-feed-worker**](https://github.com/admin11111111113/classifieds-feed-worker) | A Cloudflare Worker that turns rental listings from Vietnam's Chotot classifieds into Telegram cards, with cron, KV de-duplication and a protected manual run. |
 
 #### Websites we built (live, source on GitHub)
 | Site | About |
