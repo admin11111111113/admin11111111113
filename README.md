@@ -1,6 +1,6 @@
-### Hi, I'm Roman — AI Automation Engineer 👋
+### Deidei Corp — AI automation & software development 👋
 
-I build production systems end to end: **LLM pipelines, AI agents, browser automation, Telegram bots and serverless back-ends.** I take a task from zero to something that runs unattended in production. Based in Nha Trang, Vietnam (UTC+7). Open to remote work.
+We build production systems end to end: **LLM pipelines, AI agents, browser automation, Telegram bots and serverless back-ends.** We take a task from zero to something that runs unattended in production. Based in Nha Trang, Vietnam (UTC+7). Open to remote work.
 
 **Stack:** Python · JavaScript/Node.js · Cloudflare Workers/KV/Workers AI · Playwright / Chrome DevTools Protocol · Groq / Gemini / Claude APIs · Whisper · Edge TTS · ffmpeg · Linux VPS (nginx, systemd) · Flask · Firebase · Git
 
@@ -10,7 +10,7 @@ I build production systems end to end: **LLM pipelines, AI agents, browser autom
 | [**ai-job-hunter**](https://github.com/admin11111111113/ai-job-hunter) | An autonomous agent that collects jobs from 7 sources, scores them with an LLM and auto-applies through Greenhouse, Lever, Ashby or email with Playwright. It also tracks replies in Gmail and sends Telegram digests. |
 | [**telegram-english-tutor**](https://github.com/admin11111111113/telegram-english-tutor) | A voice AI tutor on Cloudflare Workers: Whisper STT, an LLM that corrects mistakes, Edge TTS, a 200-lesson course and spaced repetition. |
 | [**nhatrang-alert-worker**](https://github.com/admin11111111113/nhatrang-alert-worker) | A serverless monitoring bot: RSS and the Open-Meteo forecast go through regex filters, then Workers AI translates and summarizes. Results are de-duplicated in KV and delivered to Telegram. |
-| [**VideoRils**](https://videorils.com) · [site repo](https://github.com/admin11111111113/videorils-site) | My SaaS product, an AI short-video generator. It writes scripts with an LLM, voices them with TTS, picks stock media, adds word-level subtitles from Whisper and renders with ffmpeg. There is a desktop app and a browser version (WebCodecs, WASM Whisper). The product has crypto payments and licensing. |
+| [**VideoRils**](https://videorils.com) · [site repo](https://github.com/admin11111111113/videorils-site) | Our SaaS product, an AI short-video generator. Windows desktop apps (installer, auto-updater, licensing) were also published in the **Microsoft Store** (MSIX, publisher Deidei Corp). It writes scripts with an LLM, voices them with TTS, picks stock media, adds word-level subtitles from Whisper and renders with ffmpeg. There is a desktop app and a browser version (WebCodecs, WASM Whisper). The product has crypto payments and licensing. |
 
 | [**android-fleet-control**](https://github.com/admin11111111113/android-fleet-control) | A desktop app plus a cloud backend for fleets of Android phones over ADB: a health monitor, bulk actions and remote commands through a Cloudflare Durable Object. It is based on a system I ran on 2 PCs with phone racks. |
 
